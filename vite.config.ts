@@ -12,4 +12,7 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Use the Netlify preset so nitro generates a Netlify Function + _redirects on CI.
+  // In Lovable sandbox this is overridden to cloudflare-module automatically.
+  nitro: { preset: "netlify" },
 });
